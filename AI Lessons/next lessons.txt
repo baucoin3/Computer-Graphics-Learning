@@ -1,6 +1,10 @@
 ==============================================================================
   CG LEARNING ROADMAP — Oct–Dec 2026
-  Reference only. Lessons written on demand. Order matters — do not skip ahead.
+  For Brendan's own browsing of what's ahead. Not read or followed by the
+  /new-lesson skill — sequencing for each lesson is decided fresh at the time,
+  not from this file. Themes are a rough sense of order, not a strict queue —
+  feel free to jump around based on what you're curious about or what a
+  lesson surfaces as a gap.
 ==============================================================================
 
   Everything below flows from one core idea:
@@ -47,14 +51,15 @@
   "What does a surface look like, in full detail?"
 ==============================================================================
 
-  A1 · UV Mapping + Texture Fundamentals                         [L8A–L8B]
+  A1 · UV Mapping + Texture Fundamentals                         [L8A–L8F]
   ─────────────────────────────────────────────────────────────────────────
-  Stage 1 · What UVs are: parameterization, mapping 3D surface to 2D texture
-  Stage 2 · UV seams, atlases, texture coordinate conventions (OpenGL vs DX)
-  Stage 3 · Texture sampling: nearest, bilinear, trilinear filtering — why each exists
-  Stage 4 · Mipmap theory: aliasing cause, mip chain generation, when GPU picks which level
-  Stage 5 · Anisotropic filtering: oblique surfaces, bandwidth cost, quality tradeoff
-  ── Project addition: textured crate/wall in existing 03 scene ──
+  L8A · Intro — the whole-concept framing of texture mapping
+  L8B · UV parameterization + OpenGL/DX coordinate conventions
+  L8C · UV seams, atlases, and the vertex→rasterizer→fragment pipeline path
+  L8D · Texture sampling: nearest, bilinear, trilinear filtering — why each exists
+  L8E · Mipmap theory: aliasing cause, mip chain generation, LOD selection
+  L8F · Anisotropic filtering: oblique surfaces, bandwidth cost, quality tradeoff
+  ── Project addition: textured crate/wall + floor in existing 03 scene ──
 
   A2 · Normal Mapping                                             [L8C–L8D]
   ─────────────────────────────────────────────────────────────────────────
@@ -298,39 +303,22 @@
   Stage 4 · Where hardware RT is in production: Lumen, Metro Exodus, Cyberpunk 2077
 
 ==============================================================================
-  IMMEDIATE NEXT ORDER (do these in sequence, do not reorder)
+  ROUGHLY WHAT'S NEXT (loose — not a mandated order)
 ==============================================================================
 
-  ✓ L7B · Polygon Mesh Fundamentals           (written Sept30)
-  ✓ L7C · Blender Mesh Internals + Export     (written Sept30)
-  ✓ L7D · File Formats — .obj and glTF        (written Sept30)
-  ✓ L7E · Mesh Loading into OpenGL            (written Sept30)
+  Done: L7B–L7E (mesh fundamentals, Blender internals, file formats, loading)
 
-  1. A1 · UV Mapping + Texture Fundamentals   ← start here next
-  2. A2 · Normal Mapping
-  3. A3 · Material Maps
-  4. A4 · Mesh Loading (now covered by L7E — can skip or treat as review)
-  5. B1 · The Rendering Equation          ← everything downstream depends on this
-  6. B2 · PBR Cook-Torrance BRDF
-  7. B3 · HDR + Tone Mapping
-  8. B4 · Multiple Lights + UBOs
-  9. C1 · Shadow Mapping
-  10. C3 · Deferred Rendering             ← do before screen-space effects
-  11. C4 · Instanced Rendering + Culling
-  12. C5 · RenderDoc profiling            ← before moving to Theme D
-  13. D1 · Post-Processing Pipeline
-  14. D2 · SSAO
-  15. D3 · Bloom
-  16. D4 · Transparency
-  17. D5 · Anti-Aliasing
-  18. E1 · Ray Tracing Fundamentals
-  19. E2 · BVH + SAH
-  20. E3 · Whitted Ray Tracer             ← Cornell box project
-  21. E4 · Path Tracing Theory
-  22. F1 · Compute Shaders
-  23. F2 · GPU Particles
-  24. F3 · SPH Fluid (optional, simulation track)
-  25. G1 · Vulkan Awareness
-  26. G2 · Hardware Ray Tracing Awareness
+  Coming up, roughly in this area first:
+    - Theme A — textures, normal maps, material maps (what's "in progress" now)
+  Then, whenever it feels right:
+    - Theme B — the rendering equation and PBR
+    - Theme C — shadows, deferred rendering, instancing/culling
+    - Theme D — post-processing (SSAO, bloom, transparency, anti-aliasing)
+    - Theme E — ray tracing fundamentals through a Whitted tracer
+    - Theme F — compute shaders / GPU simulation (differentiator, optional)
+    - Theme G — Vulkan/modern-API awareness (no implementation needed)
+
+  None of this is fixed — jump to whatever you're curious about, or whatever
+  a lesson you're reading surfaces as a gap.
 
 ==============================================================================
