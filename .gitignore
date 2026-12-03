@@ -5,6 +5,9 @@ VR(CPS643)/
 # Build output — generated locally, never committed
 cg-work/build/
 
+# Game folder — not tracked
+Game/
+
 # Claude Code internal settings
 .claude/
 
